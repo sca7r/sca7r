@@ -33,14 +33,11 @@ Code: [Mingle](https://github.com/sca7r/mingle), [Flux](https://github.com/sca7r
 ## Other things I've built
 
 <a href="https://github.com/sca7r/Zonal-Convergence-GUI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/convio-dark.webp"><img src="assets/convio-light.webp" alt="ConvIO: my thesis at Daimler Truck. Cut wiring length by 62.8%" width="274"></picture></a>
-<a href="https://github.com/sca7r/autonomous-driving-and-platooning"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/platoon-dark.webp"><img src="assets/platoon-light.webp" alt="Platoon: model cars that find, join and follow a convoy" width="274"></picture></a>
 <a href="https://github.com/sca7r/DepthTrack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/depthtrack-dark.webp"><img src="assets/depthtrack-light.webp" alt="DepthTrack: distance and collision risk from a single dashcam" width="274"></picture></a>
 <a href="https://github.com/sca7r/autopilot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/autopilot-dark.webp"><img src="assets/autopilot-light.webp" alt="Autopilot: follows a path and dodges moving obstacles" width="274"></picture></a>
 <a href="https://github.com/sca7r/Computer-Vision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/driver-dark.webp"><img src="assets/driver-light.webp" alt="Driver monitoring: catches drivers nodding off. That's me, still awake" width="274"></picture></a>
-<a href="https://github.com/sca7r/Local-Embeddings-RAG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rag-dark.webp"><img src="assets/rag-light.webp" alt="Local RAG: ask your own PDFs questions, fully offline" width="274"></picture></a>
 <a href="https://sca7r.github.io/Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/six-wheel-dark.webp"><img src="assets/six-wheel-light.webp" alt="Six-wheel chassis: a modular off-road robot base" width="274"></picture></a>
 <a href="https://sca7r.github.io/Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ev-dark.webp"><img src="assets/ev-light.webp" alt="Electric utility vehicle: from first calculations to a prototype" width="274"></picture></a>
-<a href="https://sca7r.github.io/Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aakruti-dark.webp"><img src="assets/aakruti-light.webp" alt="Aakruti: a kit that turns existing vehicles electric" width="274"></picture></a>
 
 </div>
 
@@ -50,6 +47,7 @@ Code: [Mingle](https://github.com/sca7r/mingle), [Flux](https://github.com/sca7r
 - **[Claims Copilot](https://github.com/sca7r/claims-copilot)**: helps insurance staff work through claims, tested with cases written to trip it up
 - **[Requirements Tracker](https://github.com/sca7r/Requirements-Tracker)**: a web app for a project's requirements, priorities and progress
 - **[Robot hand overlay](https://github.com/sca7r/Robot-arm)**: turns your hand into a mechanical one, live on webcam
+- **[Local RAG](https://github.com/sca7r/Local-Embeddings-RAG)**: answers questions about your own PDFs, fully offline
 - **[PDF chat](https://github.com/sca7r/PDF-RAG-Using-OpenAI-API)**: a small question-and-answer tool for PDFs, using OpenAI
 
 ## What I work with
