@@ -1,23 +1,36 @@
-#  About Me:
-I’m a AI/ML Engineer at heart, tech explorer by choice. Building autonomous systems, diving into AI, and chasing adrenaline through Ironman, skydives, and bungee jumps.<br>I’m looking to collaborate on building models, computer vision pipelines, ADAS tech <br>Ask me about Technology, Sports, Cars.
+# Harsh Patil
 
-Core Domains:
-  - Autonomous Driving
-  - Machine Learning & AI
-  - Computer Vision
-  - Sensor Fusion
-  - Robotics Systems
-  
-##  Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ha7shpatil) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ha7shpatil) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harsh23patil96@gmail.com) 
+**Robotics and Physical AI engineer in Stuttgart.** I build the whole robot: the body, the simulation, and the software that lets it see, decide and move.
 
-#  Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=plastic&logo=nVIDIA&logoColor=green) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=plastic&logo=opengl) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![ROS](https://img.shields.io/badge/ros-%230A0FF9.svg?style=plastic&logo=ros&logoColor=white)  ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=plastic&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=plastic&logo=Keras&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=plastic&logo=jira&logoColor=white)  ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=plastic)
+My work covers robot learning, humanoid locomotion, manipulation and autonomous driving. I have an M.Eng. in Autonomous Driving from Hochschule Coburg, and wrote my thesis at Daimler Truck.
 
-###  Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
+**Open to robotics roles, and available now.**
 
----
-[![](https://visitcount.itsvg.in/api?id=harsh&icon=0&color=0)](https://visitcount.itsvg.in)
+[Portfolio](https://sca7r.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/ha7shpatil) · [Email](mailto:harsh23patil96@gmail.com)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Robots you can try in your browser
+
+| | |
+|---|---|
+| <a href="https://sca7r.github.io/mingle/"><img src="https://raw.githubusercontent.com/sca7r/mingle/main/out/demo.jpg" alt="Zing and Ming locked together, carrying a box through a warehouse" width="400"></a> | **[Mingle](https://github.com/sca7r/mingle)**: two balancing robots, [Zing](https://github.com/sca7r/Zing) and [Ming](https://github.com/sca7r/ming), lock together into one four-wheeled carrier. In simulation they find their own way and docked 200 times out of 200.<br><br>`ROS 2` `Nav2` `RTAB-Map` `MuJoCo`<br><br>**[Open the demo](https://sca7r.github.io/mingle/)** |
+| <a href="https://sca7r.github.io/flux/"><img src="https://raw.githubusercontent.com/sca7r/flux/main/media/gantry.gif" alt="Gantry robot welding a pipe part in simulation" width="400"></a> | **[Flux](https://github.com/sca7r/flux)**: a welding robot you don't have to program. A local language model plans the job, a checker can refuse the plan, and in simulation a camera and a laser find the joints.<br><br>`MuJoCo` `ROS 2` `Qwen` `FreeCAD`<br><br>**[Open the demo](https://sca7r.github.io/flux/)** |
+| <a href="https://sca7r.github.io/chhaya-humanoid/"><img src="https://raw.githubusercontent.com/sca7r/chhaya-humanoid/main/docs/media/skills.gif" alt="Chhaya walking, turning and recovering from pushes" width="400"></a> | **[Chhaya](https://github.com/sca7r/chhaya-humanoid)**: an open-source, 3D-printable humanoid, 54 cm tall. One neural network drives all 20 joints, and it learned to walk overnight on a laptop GPU.<br><br>`Isaac Lab` `MuJoCo` `Reinforcement learning`<br><br>**[Open the demo](https://sca7r.github.io/chhaya-humanoid/)** |
+
+## More work
+
+- **[Unitree G1 manipulation](https://github.com/sca7r/Learning-Based-Manipulation-for-the-Unitree-G1)**: one camera-based policy for two tasks, learned from phone videos of my own hand. 65% success over 860 random starts in simulation. Won Awign's humanoid challenge. `ACT` `Diffusion Policy`
+- **[Vision-guided arm](https://github.com/sca7r/vision-robotic-arm)**: tell it `red left` and it finds and places the cube, within 1 to 5 mm in simulation. `ROS 2` `MoveIt 2` `Gazebo`
+- **[Car MPC](https://github.com/sca7r/dynamic-car-mpc)**: a real-time controller that steers a car around obstacles in CARLA. `MPC` `LiDAR tracking`
+- **[Vehicle platooning](https://github.com/sca7r/autonomous-driving-and-platooning)**: scaled model cars that find, join and follow a platoon. `ROS 2` `V2X`
+- **[ConvIO](https://github.com/sca7r/Zonal-Convergence-GUI)**: my thesis at Daimler Truck, published in IEEE Access. It cut wiring harness length by 62.8% on real truck data.
+
+## Tools
+
+| | |
+|---|---|
+| **Robot learning** | Isaac Lab, MuJoCo, PyTorch, PPO, SAC, ACT, Diffusion Policy, LeRobot |
+| **Robotics** | ROS 2, Nav2, MoveIt 2, RTAB-Map, NVIDIA Jetson |
+| **Autonomous driving** | CARLA, MPC, V2X, LiDAR-camera fusion, CAN bus |
+| **Code and CAD** | Python, C++, Docker, Linux, FreeCAD, SolidWorks |
+
+Away from robots: football, skydiving, scuba diving and Ironman training.
